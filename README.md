@@ -37,5 +37,3 @@ Join stg_transactions to merchant_mapping in int_transactions_categorized.sql to
 ### Step 5: Marts
 
 Aggregate non-income spend by month and category in mart_monthly_budget_variance.sql, then run dbt build --full-refresh.
-
-## Working With the Data
